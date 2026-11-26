@@ -1,6 +1,11 @@
+---
+# ryl disable-line rule:line-length
+# yaml-language-server: $schema=https://raw.githubusercontent.com/espanso/espanso/refs/heads/dev/schemas/match.schema.json
+
 # espanso match file
 
-# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+# For a complete introduction, visit the official docs at:
+# https://espanso.org/docs/
 
 # You can use this file to define the base matches (aka snippets)
 # that will be available in every application when using espanso.
@@ -9,36 +14,44 @@
 # it gets replaced by the "replace" string.
 matches:
   # Simple text replacement
-  - trigger: ':espanso'
-    replace: 'Hi there!'
+  - trigger: ":espanso"
+    replace: "Hi there!"
 
-  # NOTE: espanso uses YAML to define matches, so pay attention to the indentation!
+  # NOTE: espanso uses YAML to define matches, so pay attention to the
+  # indentation!
 
   # But matches can also be dynamic:
 
   # Print the current date
-  - trigger: ':date'
-    replace: '{{date}}'
+  - trigger: ":date"
+    replace: "{{date}}"
     vars:
       - name: date
         type: date
         params:
-          format: '%Y-%m-%d'
+          format: "%Y-%m-%d"
 
   # Print the output of a shell command
-  - trigger: ':shell'
-    replace: '{{output}}'
+  - trigger: ":shell"
+    replace: "{{output}}"
     vars:
       - name: output
         type: shell
         params:
           cmd: "echo 'Hello from your shell'"
 
-  # And much more! For more information, visit the docs: https://espanso.org/docs/
+  # And much more! For more information, visit the docs:
+  # https://espanso.org/docs/
 
-  - trigger: ':br:'
-    replace: 'Best Regards,\nBryan Hoang'
+  - trigger: ":br:"
+    replace: 'Best Regards,\nBryan'
 
   # ¯\_(ツ)_/¯
-  - trigger: ':empty'
-    replace: '‎'
+  - trigger: ":empty"
+    replace: "‎"
+
+  - trigger: ":standup"
+    replace:
+      "Good morning! Here's my daily standup update,\n\nBlockers:\n-
+      \nYesterday:\n- \nToday:\n-"
+    force_clipboard: true
