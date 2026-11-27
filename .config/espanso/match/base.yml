@@ -50,8 +50,8 @@ matches:
   - trigger: ":empty"
     replace: "‎"
 
-  - trigger: ":standup"
+  - trigger: ":scrum"
     replace:
-      "Good morning! Here's my daily standup update,\n\nBlockers:\n-
+      "Good morning! Here's my daily scrum update,\n\nBlockers:\n-
       \nYesterday:\n- \nToday:\n-"
     force_clipboard: true

@@ -6,18 +6,14 @@ cflint = "github:cfmleditor/cflint"
 cocogitto = "cargo:cocogitto"
 dab = "dotnet:microsoft.dataapibuilder"
 dataverse = "npm:@microsoft/dataverse"
-delta = "github:dandavison/delta"
 diff-pdf = "github:vslavik/diff-pdf"
 dtctl = "github:dynatrace-oss/dtctl"
 ec = "github:editorconfig-checker/editorconfig-checker"
 fff-mcp = "github:dmtrkovalenko/fff"
-ffmpeg = "github:btbn/ffmpeg-builds"
-fnox = "cargo:fnox"
 gfr = "pipx:git-filter-repo"
 git-absorb = "cargo:git-absorb"
 git-grab = "cargo:git-grab"
 herdr = "github:herdrdev/herdr"
-lychee = "cargo:lychee"
 monaco = "github:dynatrace/dynatrace-configuration-as-code"
 mpv-player = "github:mpv-player/mpv"
 ntfy = "github:binwiederhier/ntfy"
@@ -30,7 +26,6 @@ rga = "cargo:ripgrep_all"
 rtk = "github:rtk-ai/rtk"
 ryl = "aqua:owenlamont/ryl"
 sccache = "cargo:sccache"
-sd = "github:chmln/sd"
 selene = "aqua:Kampfkarren/selene"
 sfw = "npm:sfw"
 skills = "npm:skills"
@@ -38,7 +33,6 @@ sqlcmd = "github:microsoft/go-sqlcmd"
 sqlfluff = "pipx:sqlfluff"
 sqlpackage = "dotnet:microsoft.sqlpackage"
 sqruff = "cargo:sqruff"
-television = "cargo:television"
 tspin = "cargo:tailspin"
 vp = "github:voidzero-dev/vite-plus"
 whisper-cpp = "github:ggml-org/whisper.cpp"
@@ -51,10 +45,6 @@ az = "github:azure/azure-cli"
 bw = "npm:@bitwarden/cli"
 # Built-in alias doesn't work on windows
 gs = "go:github.com/sigstore/gitsign"
-# Aqua backend doesn't support windows
-hunkdiff = "npm:hunkdiff"
-# Aqua backend doesn't support renaming the binary to `.exe` on windows
-sonarqube-cli = "http:sonarqube-cli"
 
 [tools]
 aube = { version = "latest" }
@@ -109,9 +99,7 @@ uv = "latest"
 yq = { version = "latest", lazy = true }
 zoxide = "latest"
 
-hunkdiff = { version = "latest", lazy = true, trust_policy_excludes = [
-  "@pierre/theme",
-] }
+hunkdiff = { version = "latest", lazy = true }
 
 [tools.ec]
 version = "latest"
