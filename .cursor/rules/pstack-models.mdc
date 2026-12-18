@@ -4,21 +4,14 @@ alwaysApply: true
 ---
 # pstack model configuration. One line per role. Delete a line to fall back to the skill default.
 # `inherit-parent` or `auto` as a value: the role runs on the parent chat model (omit Task `model`). Alias entries in a panel list still count toward its fan-out.
+# defaults: 3
 # budget: large (xhigh)
-feature, refactoring: gpt-6-luna-max
-bug-fix: gpt-6-luna-max
-perf-issue: gpt-6-luna-max
-hillclimb: gpt-6-luna-max
+feature, refactoring: gpt-6-luna-xhigh
+bug-fix: gpt-6-luna-xhigh
+perf-issue: gpt-6-luna-xhigh
+hillclimb: gpt-6-luna-xhigh
 judgment and prose: claude-opus-5-5-xhigh
-hardest tasks: claude-opus-5-5-xhigh
-how explorer: gpt-6-luna-max
-how explainer: claude-opus-5-5-xhigh
-why investigators: gpt-6-luna-max
-why synthesizer: claude-opus-5-5-xhigh
-reflect tooling: gpt-6-luna-max
-reflect judgment, divergent, synthesizer: claude-opus-5-5-xhigh
-arena runners: claude-opus-5-5-xhigh, gpt-6-luna-max
-arena cross-judge pool: claude-opus-5-5-xhigh, gpt-6-luna-max
-swarm workers: gpt-6-luna-max
-architect runners: claude-opus-5-5-xhigh, gpt-6-luna-max
-interrogate reviewers: claude-opus-5-5-xhigh, gpt-6-luna-max
+arena runners: claude-opus-5-5-high, gpt-6-luna-high
+arena cross-judge pool: claude-opus-5-5-high, gpt-6-luna-high
+swarm workers: gpt-6-luna-high
+interrogate reviewers: claude-opus-5-5-high, gpt-6-luna-high
