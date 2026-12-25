@@ -64,7 +64,7 @@ harper-cli = "latest"
 harper-ls = "latest"
 herdr = { version = "latest", lazy = true, version_prefix = "preview-", prerelease = "true" }
 hk = { version = "latest" }
-jactionlint = { version = "latest", lazy = true }
+arbitre = { version = "latest", lazy = true }
 jaq = "latest"
 kingfisher = "latest"
 lychee = "latest"
